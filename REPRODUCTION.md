@@ -110,7 +110,7 @@ Input(28,28,1) -> Conv2D(32, 3x3, strides=2, same) -> LeakyReLU(0.2) -> Dropout(
 
 **视觉结果**: 全程无法生成可辨识数字。
 
-![Failed run progression](images/failed_run_progression.png)
+![Failed run progression](Keras-GAN/images/failed_run_progression.png)
 
 ### 4.2 代码审查：定位根因
 
@@ -176,7 +176,7 @@ for epoch in range(epochs):
 - D 与 G 保持动态博弈，符合 GAN 理论预期
 - G loss 从 ~1.3 逐步下降至 ~0.9，生成器在持续进步
 
-![Successful run progression](images/successful_run_progression.png)
+![Successful run progression](Keras-GAN/images/dcgan_progression.png)
 
 ---
 
